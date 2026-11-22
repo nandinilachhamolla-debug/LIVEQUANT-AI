@@ -280,13 +280,13 @@ app.add_middleware(
         "http://localhost:5176",
         "http://127.0.0.1:5176",
         "http://localhost:5175",
-        "http://127.0.0.1:5175"
+        "http://127.0.0.1:5175",
+        "https://nandinilachhamolla-debug.github.io"
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"]
 )
-
 
 # --------------------------------------------------
 # REST API ENDPOINTS

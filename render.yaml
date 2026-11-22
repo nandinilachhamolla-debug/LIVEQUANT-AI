@@ -1,0 +1,14 @@
+﻿services:
+  - type: web
+    name: livequant-ai-backend
+    runtime: python
+    region: singapore
+    plan: free
+    buildCommand: pip install -r requirements-render.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.14.6"
+      - key: LOG_LEVEL
+        value: INFO
